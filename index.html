@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    </style>
+  </head>
+  <body>
+    <div class="container">
+    <header>
+      <img class="First-img" src="./assets/images/logo-large.svg" alt="" />
+      <div>
+        <img src="./assets/images/icon-personal-best.svg" alt="" />
+        <p>personal best : <span class="best-resulte"></span></p>
+      </div>
+    </header>
+    <!-- Start End Nav Bar -->
+    <nav>
+      
+        <p>WPA : <span class="WPA-resulte">0</span></p>
+        <p>Accuracy : <span class="Accuracy-resulte"></span></p>
+        <p>Time : <span class="Time-resulte">60</span></p>
+      
+
+      
+        
+          <p>Difficulty :</p>
+          <button>Easy</button name="">
+          <button>Medium</button>
+          <button>Hard</button>
+        
+
+        
+          <p>Mode:</p>
+          <button class="TimedStop">Timed(60s)</button >
+          <button class="Passage">Passage</button>
+        
+      
+    </nav>
+    <hr />
+    <!-- The End Nav Bar -->
+    <main>
+      <div class="blur">
+        <input type="text" id="typing" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" style="opacity: 0;">
+      <p id="text-display">
+
+      </p>
+      <!-- The First Start Of the page  -->
+      <!-- The End  of page start -->
+    </div>
+    <div class="startpage">
+      <button class="start">Start typing Test</button>
+      <p>Or click the text and start typiing</p>
+    </div>
+    </main>
+
+    <section class="theresulteWine" style="position: relative; z-index: 9999;">
+      <main>
+        <div class="new-pb"><img src="./assets/images/icon-new-pb.svg" alt=""></div>
+        <h1>High Score Smashed!</h1>
+        <p class="textone"> You're getting faster. That was incredible typing</p>
+        <div class="compon">
+          <div>
+            <p >WPM</p>
+            <p class="ScorWPA" style="color: white; font-weight: 500;"></p>
+          </div>
+            <div>
+            <p>Accuracy :</p>
+            <p class="ScorAccuracy" style="color: rgb(20, 235, 20); font-weight: 500;"> <span>%</span></p>
+          </div>
+            <div>
+            <p>Characters</p>
+            <p> <span class="ScoreCharacters"  style="color:  rgb(20, 235, 20);" > 120</span>/<span class="Goodresult" style="color: red;">5</span></p>
+          </div>
+        </div>
+        <button class="Restart" style="background-color: inherit; text-align: center; padding: 5px; color: white; font-weight: 500; border: 2px solid blue;">Restart</button>
+        <img class="Complete" style="width: 100%; position: absolute; bottom: -100px; z-index: -1;" src="./assets/images/pattern-confetti.svg" alt="">
+      </main>
+    </section>
+    <!--Start the section two -->
+      <section class="resultelose" style="position: relative; z-index: 9999;">
+      <main>
+        <div class="new-pb"><img src="./assets/images/icon-completed.svg" alt=""></div>
+        <h1>Test Complete!</h1>
+        <p class="texttwo">Soliid run Keep pushing to beat your high score </p>
+        <div class="compon">
+          <div>
+            <p >WPM</p>
+            <p class="ScorWPA2" style="color: white; font-weight: 500;"></p>
+          </div>
+            <div>
+            <p>Accuracy</p>
+            <p class="ScorAccuracy2" style="color: rgb(20, 235, 20); font-weight: 500;"> <span>%</span></p>
+          </div>
+            <div>
+            <p>Characters</p>
+            <p> <span class="ScoreCharacters2"  style="color:  rgb(20, 235, 20);" > 120</span>/<span class="Goodresult2" style="color: red;">5</span></p>
+          </div>
+        </div>
+        <button class="Restart2" style="background-color: inherit; text-align: center; padding: 5px; color: white; font-weight: 500; border: 2px solid blue;">Restart</button>
+        <img class="Complete2"  style="width: 100%; position: absolute; bottom: -100px; z-index: -1;" src="./assets/images/pattern-confetti.svg" alt="">
+      </main>
+    </section>
+    </div>
+    <script src="selector.js" type="module"></script>
+    <script src="main.js" type="module" defer></script>
+  </body>
+</html>
