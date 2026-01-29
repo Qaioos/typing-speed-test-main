@@ -131,13 +131,15 @@ function theinputFun() {
       const userChar = uservalue[index];
       if (userChar == null) {
         charspan.classList.remove("corect", "uncorect");
-      } else if (userChar === charspan.textContent) {
+      } else if (userChar.toLowerCase() === charspan.textContent.toLowerCase()) {
+        document.querySelector('audio').play();
         El.best.textContent = +El.best.textContent + 1;
         El.Accuracy.textContent -= 1;
         Wparesult = Wparesult + 1;
         charspan.classList.add("corect");
         charspan.classList.remove("uncorect");
       } else {
+        document.querySelector('audio').play();
         Wparesult = Wparesult - 1;
         charspan.classList.add("uncorect");
         charspan.classList.remove("corect");
